@@ -1,0 +1,21 @@
+[project]
+name = "repo-hunter"
+version = "0.1.0"
+description = "AI-powered repo orientation, bug discovery, and task scaffolding"
+authors = [{name = "Rajesh Dawadi"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["rich>=13.0.0", "openai>=1.0.0", "requests>=2.28.0"]
+
+[project.scripts]
+repo-hunter = "repo_hunter.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["repo_hunter"]
+include = [
+    "repo_hunter/data/*.json",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

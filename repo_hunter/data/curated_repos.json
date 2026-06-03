@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Docusaurus",
+    "url": "https://github.com/facebook/docusaurus",
+    "description": "Easy to maintain open source documentation websites.",
+    "rank": 1,
+    "suitability": "Very High"
+  },
+  {
+    "name": "React",
+    "url": "https://github.com/facebook/react",
+    "description": "The library for web and native user interfaces.",
+    "rank": 2,
+    "suitability": "Very High"
+  },
+  {
+    "name": "Relay",
+    "url": "https://github.com/facebook/relay",
+    "description": "Relay is a JavaScript framework for building data-driven React applications.",
+    "rank": 4,
+    "suitability": "High"
+  },
+  {
+    "name": "React Native",
+    "url": "https://github.com/facebook/react-native",
+    "description": "A framework for building native applications using React",
+    "rank": 5,
+    "suitability": "High"
+  },
+  {
+    "name": "watchman",
+    "url": "https://github.com/facebook/watchman",
+    "description": "Watches files and records, or triggers actions, when they change.",
+    "rank": 6,
+    "suitability": "High"
+  },
+  {
+    "name": "infer",
+    "url": "https://github.com/facebook/infer",
+    "description": "A static analyzer for Java, C, C++, and Objective-C",
+    "rank": 7,
+    "suitability": "High"
+  },
+  {
+    "name": "Buck2",
+    "url": "https://github.com/facebook/buck2",
+    "description": "Build system, successor to Buck",
+    "rank": 8,
+    "suitability": "High"
+  },
+  {
+    "name": "Sapling SCM",
+    "url": "https://github.com/facebook/sapling",
+    "description": "A Scalable, User-Friendly Source Control System.",
+    "rank": 9,
+    "suitability": "High"
+  },
+  {
+    "name": "litho",
+    "url": "https://github.com/facebook/litho",
+    "description": "A declarative framework for building efficient UIs on Android.",
+    "rank": 11,
+    "suitability": "Medium-High"
+  },
+  {
+    "name": "Fresco",
+    "url": "https://github.com/facebook/fresco",
+    "description": "An Android library for managing images and the memory they use.",
+    "rank": 12,
+    "suitability": "Medium-High"
+  },
+  {
+    "name": "Yoga",
+    "url": "https://github.com/facebook/yoga",
+    "description": "Yoga is an embeddable layout engine targeting web standards.",
+    "rank": 13,
+    "suitability": "Medium-High"
+  },
+  {
+    "name": "proxygen",
+    "url": "https://github.com/facebook/proxygen",
+    "description": "A collection of C++ HTTP libraries including an easy to use HTTP server.",
+    "rank": 14,
+    "suitability": "Medium"
+  },
+  {
+    "name": "fbthrift",
+    "url": "https://github.com/facebook/fbthrift",
+    "description": "Facebook's branch of Apache Thrift, including a new C++ server.",
+    "rank": 15,
+    "suitability": "Medium"
+  },
+  {
+    "name": "hhvm",
+    "url": "https://github.com/facebook/hhvm",
+    "description": "A virtual machine for executing programs written in Hack.",
+    "rank": 16,
+    "suitability": "Medium"
+  },
+  {
+    "name": "rocksdb",
+    "url": "https://github.com/facebook/rocksdb",
+    "description": "A library that provides an embeddable, persistent key-value store for fast storage.",
+    "rank": 17,
+    "suitability": "Medium"
+  },
+  {
+    "name": "Hermes",
+    "url": "https://github.com/facebook/hermes",
+    "description": "A JavaScript engine optimized for running React Native.",
+    "rank": 18,
+    "suitability": "Medium"
+  },
+  {
+    "name": "componentkit",
+    "url": "https://github.com/facebook/componentkit",
+    "description": "A React-inspired view framework for iOS.",
+    "rank": 19,
+    "suitability": "Medium"
+  },
+  {
+    "name": "fbrell",
+    "url": "https://github.com/fbsamples/fbrell",
+    "description": "An interactive environment to explore the Facebook JavaScript SDK.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "pyre2",
+    "url": "https://github.com/facebook/pyre2",
+    "description": "Python wrapper for RE2",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "facebook-android-sdk",
+    "url": "https://github.com/facebook/facebook-android-sdk",
+    "description": "Used to integrate Android apps with Facebook Platform.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "Facebook SDK for iOS",
+    "url": "https://github.com/facebook/facebook-ios-sdk",
+    "description": "Used to integrate the Facebook Platform with your iOS & tvOS apps.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "SocketRocket",
+    "url": "https://github.com/facebookincubator/SocketRocket",
+    "description": "A conforming Objective-C WebSocket client library.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "folly",
+    "url": "https://github.com/facebook/folly",
+    "description": "An open-source C++ library developed and used at Facebook.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "presto",
+    "url": "https://github.com/prestodb/presto",
+    "description": "The official home of the Presto distributed SQL query engine for big data",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "chef-utils",
+    "url": "https://github.com/facebook/chef-utils",
+    "description": "Utilities related to Chef",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "mysql-5.6",
+    "url": "https://github.com/facebook/mysql-5.6",
+    "description": "Facebook's branch of the Oracle MySQL database. This includes MyRocks.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "Wit.ai",
+    "url": "https://github.com/wit-ai/wit",
+    "description": "Natural Language Interface for apps and devices",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "fishhook",
+    "url": "https://github.com/facebook/fishhook",
+    "description": "A library that enables dynamically rebinding symbols in Mach-O binaries running on iOS.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "mcrouter",
+    "url": "https://github.com/facebook/mcrouter",
+    "description": "Mcrouter is a memcached protocol router for scaling memcached deployments.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "Bolts-ObjC",
+    "url": "https://github.com/boltsframework/Bolts-ObjC",
+    "description": "Bolts is a collection of low-level libraries designed to make developing mobile apps easier.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "Bolts-Java",
+    "url": "https://github.com/boltsframework/Bolts-Java",
+    "description": "[Archive] Bolts is a collection of low-level libraries designed to make developing mobile apps easier.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "chisel",
+    "url": "https://github.com/facebook/chisel",
+    "description": "Chisel is a collection of LLDB commands to assist debugging iOS apps.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "IT-CPE",
+    "url": "https://github.com/facebook/IT-CPE",
+    "description": "Meta's Client Platform Engineering tools. Some of the tools we have written to help manage our fleet of client systems.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "Haxl",
+    "url": "https://github.com/facebook/Haxl",
+    "description": "A Haskell library that simplifies access to remote data, such as databases or web-based services.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "hhvm-third-party",
+    "url": "https://github.com/hhvm/hhvm-third-party",
+    "description": "All of the dependencies that hhvm needs which don't have nice packages",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "mapillary_tools",
+    "url": "https://github.com/mapillary/mapillary_tools",
+    "description": "Command line tools for processing and uploading Mapillary imagery",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "facebook-php-business-sdk",
+    "url": "https://github.com/facebook/facebook-php-business-sdk",
+    "description": "PHP SDK for Meta Marketing API",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "WDT",
+    "url": "https://github.com/facebook/wdt",
+    "description": "Warp speed Data Transfer (WDT)  is an embeddedable library (and command line tool) aiming to transfer data between 2 systems as fast as possible over multiple TCP paths.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "jsx",
+    "url": "https://github.com/facebook/jsx",
+    "description": "The JSX specification is a XML-like syntax extension to ECMAScript.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "facebook-python-business-sdk",
+    "url": "https://github.com/facebook/facebook-python-business-sdk",
+    "description": "Python SDK for Meta Marketing APIs",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "grocery-delivery",
+    "url": "https://github.com/facebook/grocery-delivery",
+    "description": "The Grocery Delivery utility for managing cookbook uploads to distributed Chef backends.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "taste-tester",
+    "url": "https://github.com/facebook/taste-tester",
+    "description": "Software to manage a chef-zero instance and use it to test changes on production servers.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "between-meals",
+    "url": "https://github.com/facebook/between-meals",
+    "description": "A library to provide calculations between Chef diffs.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "fatal",
+    "url": "https://github.com/facebook/fatal",
+    "description": "Fatal is a library for fast prototyping software in modern C++. It provides facilities to enhance the expressive power of C++. The library is heavily based on template meta-programming, while keeping the complexity under-the-hood.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "pywit",
+    "url": "https://github.com/wit-ai/pywit",
+    "description": "Python library for Wit.ai",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "wit-ruby",
+    "url": "https://github.com/wit-ai/wit-ruby",
+    "description": "Ruby library for Wit.ai",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "flow",
+    "url": "https://github.com/facebook/flow",
+    "description": "Adds static typing to JavaScript to improve developer productivity and code quality.",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "OpenSfM",
+    "url": "https://github.com/mapillary/OpenSfM",
+    "description": "Open source Structure-from-Motion pipeline",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "flow-bin",
+    "url": "https://github.com/flow/flow-bin",
+    "description": "Binary wrapper for Flow - A static type checker for JavaScript",
+    "rank": 999,
+    "suitability": "Unknown"
+  },
+  {
+    "name": "wangle",
+    "url": "https://github.com/facebook/wangle",
+    "description": "Wangle is a framework providing a set of common client/server abstractions for building services in a consistent, modular, and composable way.",
+    "rank": 999,
+    "suitability": "Unknown"
+  }
+]

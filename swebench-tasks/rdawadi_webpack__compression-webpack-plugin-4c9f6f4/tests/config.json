@@ -1,0 +1,13 @@
+{
+  "base_commit": "4c9f6f4f4b3a1e61962e190ea2d651d23175aa18",
+  "test_patch": "",
+  "patch": "",
+  "fail_to_pass": [
+    "deleteOriginalAssets.test.js::should work and delete original assets when function used"
+  ],
+  "pass_to_pass": [
+    "deleteOriginalAssets.test.js::should work with true value",
+    "deleteOriginalAssets.test.js::should work and do not delete original assets",
+    "validate-options.test.js::validate options"
+  ]
+}

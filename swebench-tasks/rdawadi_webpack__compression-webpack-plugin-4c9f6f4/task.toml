@@ -1,0 +1,12 @@
+version = "1.0"
+
+[task]
+name = "rdawadi_webpack__compression-webpack-plugin-4c9f6f4"
+base_commit = "4c9f6f4f4b3a1e61962e190ea2d651d23175aa18"
+repo = "webpack/compression-webpack-plugin"
+language = "javascript"
+test_framework = "jest"
+generator = "repo-hunter"
+
+[task.tags]
+tags = ["SWEBench-External", "javascript", "webpack", "plugin"]
